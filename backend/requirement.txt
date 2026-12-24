@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+mcp<2
+pandas
+python-dotenv
+requests

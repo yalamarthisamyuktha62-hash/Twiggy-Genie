@@ -69,7 +69,9 @@ Twiggy-Genie/
 │       └── restaurants.json
 │
 ├── .gitignore
-│
+│__ frontend
+    ├── app.py
+    ├── requirement.txt
 └── README.md
 ```
 
@@ -138,7 +140,37 @@ http://127.0.0.1:8000/docs
 - Organizes restaurant and food information.
 - Demonstrates practical AI agent integration.
 
-## 🔮 11. Future Enhancements
+  ## 11. Frontend Development
+
+### Technologies Used
+- Python
+- Streamlit
+- Requests
+
+### Description
+The frontend of Twiggy Genie is developed using Streamlit.
+It provides a simple and interactive user interface for customers.
+
+### Key Features
+- Home Page
+- Restaurants
+- Food Menu
+- My Cart
+- Place Order
+- Track Order
+- API Status
+
+### Backend Integration
+The frontend communicates with the FastAPI backend through HTTP requests.
+https://twiggy-genie-1-umzp.onrender.com/docs
+
+### Deployment
+The frontend is deployed using Streamlit Community Cloud.
+
+### Live Application
+https://yalamarthisamyuktha62-hash-twiggy-genie-frontendapp-rug7ud.streamlit.app/
+
+## 🔮 12. Future Enhancements
 
 - Online payment gateway integration.
 - Real-time order tracking.
@@ -149,7 +181,7 @@ http://127.0.0.1:8000/docs
 - Delivery partner integration.
 - Real-time restaurant availability.
 
-## 👩‍💻 12. Developer Information
+## 👩‍💻 13. Developer Information
 
 **Project Name:** Twiggy Genie – AI Food Ordering Agent
 
@@ -161,7 +193,7 @@ http://127.0.0.1:8000/docs
 
 https://github.com/yalamarthisamyuktha62-hash/Twiggy-Genie
 
-## 🎉 13. Conclusion
+## 🎉 14. Conclusion
 
 Twiggy Genie is an AI-powered food ordering agent that demonstrates how Artificial Intelligence and the Model Context Protocol can simplify food ordering operations.
 

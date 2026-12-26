@@ -80,7 +80,38 @@ The FastAPI backend provides endpoints for:
    <img width="1536" height="1024" alt="WhatsApp Image 2026-12-24 at 9 47 28 PM" src="https://github.com/user-attachments/assets/c6d5a9d8-7953-4c36-bf26-b53dd3767627" />
 
 
-## 7. Current Limitations
+
+## 7. Frontend Development
+
+### Technologies Used
+- Python
+- Streamlit
+- Requests
+
+### Description
+The frontend of Twiggy Genie is developed using Streamlit.
+It provides a simple and interactive user interface for customers.
+
+### Key Features
+- Home Page
+- Restaurants
+- Food Menu
+- My Cart
+- Place Order
+- Track Order
+- API Status
+
+### Backend Integration
+The frontend communicates with the FastAPI backend through HTTP requests.
+https://twiggy-genie-1-umzp.onrender.com/docs
+
+### Deployment
+The frontend is deployed using Streamlit Community Cloud.
+
+### Live Application
+https://yalamarthisamyuktha62-hash-twiggy-genie-frontendapp-rug7ud.streamlit.app/
+
+## 8. Current Limitations
 
 - Uses sample project data.
 - Cart and order data are not backed by a production database.
@@ -88,7 +119,7 @@ The FastAPI backend provides endpoints for:
 - Online payment integration is not implemented.
 - Public deployment is not yet confirmed.
 
-## 8. Future Enhancements
+## 9. Future Enhancements
 
 - Database integration
 - Improved authentication and security
@@ -100,6 +131,6 @@ The FastAPI backend provides endpoints for:
   <img width="1536" height="1024" alt="WhatsApp Image 2026-12-24 at 9 47 23 PM" src="https://github.com/user-attachments/assets/fe75f00e-881c-4592-9606-3aa4c3be3fb4" />
 
 
-## 9. Conclusion
+## 10. Conclusion
 
 Twiggy Genie demonstrates how FastAPI and MCP can be used to build a modular AI-powered food-ordering system. The project provides a foundation for future intelligent food-ordering applications.
